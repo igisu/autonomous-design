@@ -2,8 +2,8 @@
 
 | 画像ID | 予定パス | 撮る状態 | 利用箇所 | 状態 |
 | --- | --- | --- | --- | --- |
-| ATT-01 | assets/screenshots/ATT-01-monthly.png | 月別一覧で対象月と対象者が分かる状態 | 投影5枚目・配布用手順1 | 未撮影 |
-| ATT-02 | assets/screenshots/ATT-02-daily.png | 同じ対象者の日別内訳で日付と表示項目が分かる状態 | 投影5・6枚目の候補・配布用手順2 | 未撮影 |
-| SHIFT-02 | assets/screenshots/SHIFT-02-proposal.png | シフト案で対象期間と該当時間帯が分かる状態 | 投影4枚目 | 未撮影 |
+| [削除] ATT-01 | assets/screenshots/ATT-01-monthly.png | 月別一覧で対象月と対象者が分かる状態 | 投影5枚目・配布用手順1 | 未撮影 |
+| [削除] ATT-02 | assets/screenshots/ATT-02-daily.png | 同じ対象者の日別内訳で日付と表示項目が分かる状態 | 投影5・6枚目の候補・配布用手順2 | 未撮影 |
+| [削除] SHIFT-02 | assets/screenshots/SHIFT-02-proposal.png | シフト案で対象期間と該当時間帯が分かる状態 | 投影4枚目 | 未撮影 |
 
 撮影ごとに、台帳へ撮影日・対象環境・権限・写り込み確認結果を記入する。差し替える場合は同じ状態の画像に同じIDを使い、異なる状態を追加する場合は別IDを振る。版管理で旧版と区別できるよう、更新日と影響先を REVIEW.md に残す。
